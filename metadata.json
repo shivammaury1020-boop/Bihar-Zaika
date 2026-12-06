@@ -1,0 +1,6 @@
+{
+  "name": "Bihar Zaika – Bihar Ka Asli Swad",
+  "description": "Experience the authentic taste of Bihar with Bihar Zaika. Explore traditional Desi Ghee Thekua, flaky Mathari, roasted Sattu Drink, Petha, and festive gift hampers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

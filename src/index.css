@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-maroon: #641E24;
+    --color-burgundy: #401419;
+    --color-saffron: #D99B36;
+    --color-cream: #FFF8EC;
+    --color-beige: #F2E7D5;
+    --color-dark: #241C19;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FFF8EC;
+    color: #241C19;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-serif-display {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.heritage-lattice-bg {
+  background-image: radial-gradient(rgba(100, 30, 36, 0.07) 1px, transparent 1px),
+    radial-gradient(rgba(217, 155, 54, 0.08) 1px, #FFF8EC 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.royal-jharokha-bg {
+  background-image: radial-gradient(rgba(217, 155, 54, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-scale-fade-in {
+  animation: scaleFadeIn 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
